@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="SermonsCollectionViewCell" id="gTV-IL-0wX" customClass="SermonsCollectionViewCell" customModule="MGOCSM" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="143" height="154"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="143" height="154"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Iwk-nQ-D6V">
+                        <rect key="frame" x="0.0" y="0.0" width="143" height="154"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="sermon" translatesAutoresizingMaskIntoConstraints="NO" id="duc-yK-Flb">
+                                <rect key="frame" x="0.0" y="0.0" width="143" height="154"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vWJ-oj-ZpB">
+                                <rect key="frame" x="20" y="20" width="103" height="17"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ror-g8-cvc">
+                                <rect key="frame" x="20" y="117" width="103" height="17"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="Ror-g8-cvc" secondAttribute="bottom" constant="20" id="0Sx-nr-Hs2"/>
+                            <constraint firstAttribute="bottom" secondItem="duc-yK-Flb" secondAttribute="bottom" id="39f-I3-LZu"/>
+                            <constraint firstAttribute="trailing" secondItem="vWJ-oj-ZpB" secondAttribute="trailing" constant="20" id="9S5-k6-ki6"/>
+                            <constraint firstItem="vWJ-oj-ZpB" firstAttribute="top" secondItem="Iwk-nQ-D6V" secondAttribute="top" constant="20" id="DpW-bn-yDh"/>
+                            <constraint firstItem="duc-yK-Flb" firstAttribute="leading" secondItem="Iwk-nQ-D6V" secondAttribute="leading" id="Mxi-fx-O9w"/>
+                            <constraint firstItem="Ror-g8-cvc" firstAttribute="top" relation="greaterThanOrEqual" secondItem="vWJ-oj-ZpB" secondAttribute="bottom" constant="20" id="P5f-8g-sm2"/>
+                            <constraint firstAttribute="trailing" secondItem="Ror-g8-cvc" secondAttribute="trailing" constant="20" id="QUC-Sn-7a9"/>
+                            <constraint firstItem="vWJ-oj-ZpB" firstAttribute="leading" secondItem="Iwk-nQ-D6V" secondAttribute="leading" constant="20" id="cL5-XZ-rwk"/>
+                            <constraint firstItem="Ror-g8-cvc" firstAttribute="leading" secondItem="Iwk-nQ-D6V" secondAttribute="leading" constant="20" id="cgI-vB-NTj"/>
+                            <constraint firstItem="duc-yK-Flb" firstAttribute="top" secondItem="Iwk-nQ-D6V" secondAttribute="top" id="f0G-r0-a6R"/>
+                            <constraint firstAttribute="trailing" secondItem="duc-yK-Flb" secondAttribute="trailing" id="lPo-MD-JJG"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="Iwk-nQ-D6V" secondAttribute="bottom" id="5YX-mN-S5G"/>
+                <constraint firstItem="Iwk-nQ-D6V" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="VCO-zQ-GsG"/>
+                <constraint firstItem="Iwk-nQ-D6V" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="VXQ-MH-a68"/>
+                <constraint firstAttribute="trailing" secondItem="Iwk-nQ-D6V" secondAttribute="trailing" id="p0H-6Q-mzM"/>
+            </constraints>
+            <size key="customSize" width="143" height="154"/>
+            <connections>
+                <outlet property="bottomLabel" destination="Ror-g8-cvc" id="IJq-up-RDg"/>
+                <outlet property="sermonsImg" destination="duc-yK-Flb" id="R7c-Xg-MKX"/>
+                <outlet property="topLabel" destination="vWJ-oj-ZpB" id="GfM-fB-zpe"/>
+            </connections>
+            <point key="canvasLocation" x="41.984732824427482" y="-30.281690140845072"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="sermon" width="164" height="247"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

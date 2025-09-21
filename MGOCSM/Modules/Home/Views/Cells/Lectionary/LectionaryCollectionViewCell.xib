@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="LectionaryCollectionViewCell" id="gTV-IL-0wX" customClass="LectionaryCollectionViewCell" customModule="MGOCSM" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="120" height="129"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="120" height="129"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jhg-0r-aYt">
+                        <rect key="frame" x="0.0" y="0.0" width="120" height="129"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="4ej-7I-FIM">
+                                <rect key="frame" x="0.0" y="0.0" width="120" height="129"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="lectionary" translatesAutoresizingMaskIntoConstraints="NO" id="xKM-dn-A3f">
+                                        <rect key="frame" x="0.0" y="0.0" width="120" height="129"/>
+                                    </imageView>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Mqb-1W-gNd">
+                                        <rect key="frame" x="0.0" y="0.0" width="120" height="129"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MeY-fD-t4f">
+                                        <rect key="frame" x="8" y="99.333333333333329" width="104" height="21.666666666666671"/>
+                                        <fontDescription key="fontDescription" type="boldSystem" pointSize="18"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="arrow.forward" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="EWJ-wP-Awc">
+                                        <rect key="frame" x="92" y="10.999999999999998" width="20" height="14.33333333333333"/>
+                                        <color key="tintColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="20" id="aqn-cj-hOc"/>
+                                            <constraint firstAttribute="width" constant="20" id="lbJ-Q7-UDe"/>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <color key="backgroundColor" red="0.96078431369999995" green="0.95686274510000002" blue="0.95294117649999999" alpha="0.0" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstItem="MeY-fD-t4f" firstAttribute="leading" secondItem="4ej-7I-FIM" secondAttribute="leading" constant="8" id="1O3-p1-Kv6"/>
+                                    <constraint firstAttribute="trailing" secondItem="MeY-fD-t4f" secondAttribute="trailing" constant="8" id="4u1-ci-uNb"/>
+                                    <constraint firstAttribute="bottom" secondItem="xKM-dn-A3f" secondAttribute="bottom" id="6pj-Me-YgR"/>
+                                    <constraint firstItem="xKM-dn-A3f" firstAttribute="top" secondItem="4ej-7I-FIM" secondAttribute="top" id="8b7-jK-wNJ"/>
+                                    <constraint firstItem="Mqb-1W-gNd" firstAttribute="leading" secondItem="4ej-7I-FIM" secondAttribute="leading" id="Aq2-Aa-NeZ"/>
+                                    <constraint firstAttribute="trailing" secondItem="EWJ-wP-Awc" secondAttribute="trailing" constant="8" id="F8R-yj-dQB"/>
+                                    <constraint firstAttribute="trailing" secondItem="xKM-dn-A3f" secondAttribute="trailing" id="Nhp-si-F5v"/>
+                                    <constraint firstItem="Mqb-1W-gNd" firstAttribute="top" secondItem="4ej-7I-FIM" secondAttribute="top" id="PNe-6s-H7o"/>
+                                    <constraint firstAttribute="trailing" secondItem="Mqb-1W-gNd" secondAttribute="trailing" id="b5A-F9-U38"/>
+                                    <constraint firstItem="xKM-dn-A3f" firstAttribute="leading" secondItem="4ej-7I-FIM" secondAttribute="leading" id="jVC-RU-Ark"/>
+                                    <constraint firstAttribute="bottom" secondItem="Mqb-1W-gNd" secondAttribute="bottom" id="kcg-b6-H7d"/>
+                                    <constraint firstItem="EWJ-wP-Awc" firstAttribute="top" secondItem="4ej-7I-FIM" secondAttribute="top" constant="8" id="u5m-eY-hDk"/>
+                                    <constraint firstAttribute="bottom" secondItem="MeY-fD-t4f" secondAttribute="bottom" constant="8" id="w7S-c5-1kU"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="firstColor">
+                                        <color key="value" red="0.96078431369999995" green="0.96078431369999995" blue="0.95686274510000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </userDefinedRuntimeAttribute>
+                                    <userDefinedRuntimeAttribute type="color" keyPath="secondColor">
+                                        <color key="value" red="0.92549019607843142" green="0.71764705882352942" blue="0.41176470588235292" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="4ej-7I-FIM" firstAttribute="leading" secondItem="jhg-0r-aYt" secondAttribute="leading" id="bft-6F-pn1"/>
+                            <constraint firstItem="4ej-7I-FIM" firstAttribute="top" secondItem="jhg-0r-aYt" secondAttribute="top" id="cQi-cg-Vr1"/>
+                            <constraint firstAttribute="bottom" secondItem="4ej-7I-FIM" secondAttribute="bottom" id="vB2-pk-jej"/>
+                            <constraint firstAttribute="trailing" secondItem="4ej-7I-FIM" secondAttribute="trailing" id="w9X-zt-2nR"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="jhg-0r-aYt" secondAttribute="trailing" id="Dxu-cC-qUk"/>
+                <constraint firstItem="jhg-0r-aYt" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="RQt-wa-IZg"/>
+                <constraint firstAttribute="bottom" secondItem="jhg-0r-aYt" secondAttribute="bottom" id="dgq-cW-27Z"/>
+                <constraint firstItem="jhg-0r-aYt" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="qbn-jY-xPQ"/>
+            </constraints>
+            <size key="customSize" width="120" height="129"/>
+            <connections>
+                <outlet property="sermonImg" destination="xKM-dn-A3f" id="9D8-Ab-08y"/>
+                <outlet property="topContainerView" destination="Mqb-1W-gNd" id="Xaf-sd-6lJ"/>
+                <outlet property="topLabel" destination="MeY-fD-t4f" id="a9Y-Ki-U2b"/>
+            </connections>
+            <point key="canvasLocation" x="122.13740458015266" y="46.83098591549296"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="arrow.forward" catalog="system" width="128" height="95"/>
+        <image name="lectionary" width="736" height="995"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

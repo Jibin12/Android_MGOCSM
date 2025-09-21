@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="ShimoTableViewCell" rowHeight="61" id="KGk-i7-Jjw" customClass="ShimoTableViewCell" customModule="MGOCSM" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="61"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="61"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="V10-yx-x96">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="61"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Preface" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dSC-1e-THD">
+                                <rect key="frame" x="16" y="16" width="250" height="29"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="18"/>
+                                <color key="textColor" red="0.78823529410000004" green="0.42745098040000001" blue="0.41176470590000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BhW-YV-p5l">
+                                <rect key="frame" x="274" y="16" width="30" height="29"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="30" id="hxt-PV-KS6"/>
+                                </constraints>
+                                <color key="tintColor" red="0.37647058820000001" green="0.37647058820000001" blue="0.37647058820000001" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" image="chevron.right" catalog="system"/>
+                                <connections>
+                                    <action selector="accessoryBtnTapped:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="Xlx-Pp-vuK"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="BhW-YV-p5l" firstAttribute="leading" secondItem="dSC-1e-THD" secondAttribute="trailing" constant="8" id="Bja-P6-JdT"/>
+                            <constraint firstItem="dSC-1e-THD" firstAttribute="leading" secondItem="V10-yx-x96" secondAttribute="leading" constant="16" id="Bss-0H-Ozw"/>
+                            <constraint firstAttribute="bottom" secondItem="BhW-YV-p5l" secondAttribute="bottom" constant="16" id="R6U-R6-q48"/>
+                            <constraint firstItem="dSC-1e-THD" firstAttribute="top" secondItem="V10-yx-x96" secondAttribute="top" constant="16" id="gjR-8R-CGN"/>
+                            <constraint firstAttribute="trailing" secondItem="BhW-YV-p5l" secondAttribute="trailing" constant="16" id="sPj-n7-jCC"/>
+                            <constraint firstAttribute="bottom" secondItem="dSC-1e-THD" secondAttribute="bottom" constant="16" id="zSN-2G-dtL"/>
+                            <constraint firstItem="BhW-YV-p5l" firstAttribute="top" secondItem="V10-yx-x96" secondAttribute="top" constant="16" id="zaf-ke-Wpd"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="V10-yx-x96" secondAttribute="bottom" id="4oV-aU-9vl"/>
+                    <constraint firstItem="V10-yx-x96" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="Qpe-VQ-HVW"/>
+                    <constraint firstAttribute="trailing" secondItem="V10-yx-x96" secondAttribute="trailing" id="d1H-co-xz0"/>
+                    <constraint firstItem="V10-yx-x96" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="u8k-C2-b8D"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="accessoryBtn" destination="BhW-YV-p5l" id="nWR-kO-KRJ"/>
+                <outlet property="dataContainer" destination="V10-yx-x96" id="IBq-Wg-fqd"/>
+                <outlet property="prefaceLabel" destination="dSC-1e-THD" id="deP-7N-Kis"/>
+            </connections>
+            <point key="canvasLocation" x="178.62595419847327" y="12.323943661971832"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="chevron.right" catalog="system" width="97" height="128"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

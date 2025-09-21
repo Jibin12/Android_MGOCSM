@@ -15,6 +15,10 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         // Override point for customization after application launch.
+        let previousDate = Date()
+        if UserDefaults.standard.object(forKey: "previousDate") as? Date == nil {
+            UserDefaults.standard.set(previousDate, forKey: "previousDate")
+        }
         return true
     }
 

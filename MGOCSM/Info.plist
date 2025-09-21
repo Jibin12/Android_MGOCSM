@@ -2,6 +2,30 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>UIAppFonts</key>
+	<array>
+		<string>BricolageGrotesque-VariableFont_opsz,wdth,wght.ttf</string>
+		<string>BricolageGrotesque-96ptExtraBold_ExtraLight.ttf</string>
+		<string>BricolageGrotesque-96ptExtraBold_Light.ttf</string>
+		<string>BricolageGrotesque-96ptExtraBold_Regular.ttf</string>
+		<string>BricolageGrotesque-96ptExtraBold_Medium.ttf</string>
+		<string>BricolageGrotesque-96ptExtraBold_SemiBold.ttf</string>
+		<string>BricolageGrotesque-96ptExtraBold_Bold.ttf</string>
+		<string>BricolageGrotesque-96ptExtraBold_ExtraBold.ttf</string>
+	</array>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array/>
+			<key>LSApplicationQueriesSchemes</key>
+			<array>
+				<string>comgooglemaps</string>
+			</array>
+		</dict>
+	</array>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
@@ -16,7 +40,7 @@
 					<key>UISceneDelegateClassName</key>
 					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
 					<key>UISceneStoryboardFile</key>
-					<string>Main</string>
+					<string>HomeVC</string>
 				</dict>
 			</array>
 		</dict>
